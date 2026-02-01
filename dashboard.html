@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Teacher On Duty</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.28/jspdf.plugin.autotable.min.js"></script>
+
+
+  <script type="module" src="tod.js"></script>
+</head>
+<body>
+
+<header>
+  <img src="Screenshot_20260201_085443.jpg" class="logo">
+  <div>
+    <h2>Lower Niger River Basin Staff College</h2>
+    <p>Teacher On Duty: <span id="teacherName"></span></p>
+  </div>
+  <button id="logoutBtn">Logout</button>
+</header>
+
+<section class="info">
+  <label>
+    Date:
+    <input type="date" id="dutyDate">
+  </label>
+  <p>Day: <strong id="dayName"></strong></p>
+</section>
+
+<section class="form">
+  <select id="classSelect">
+    <option value="">Select Class</option>
+    <option>JS1A</option><option>JS1B</option>
+    <option>JS2A</option><option>JS2B</option>
+    <option>JS3A</option><option>JS3B</option>
+    <option>SS1A</option><option>SS1B</option>
+    <option>SS2A</option><option>SS2B</option>
+    <option>SS3A</option><option>SS3B</option>
+  </select>
+
+  <input id="presentInput" type="number" placeholder="No Present">
+  <input id="absentInput" type="number" placeholder="No Absent">
+  <input id="totalInput" type="number" placeholder="Total in Class" readonly>
+  <input id="absentNamesInput" placeholder="Absent Names (comma separated)">
+
+  <button id="addClassBtn">Add Class</button>
+</section>
+
+<table>
+  <thead>
+    <tr>
+      <th>Class</th>
+      <th>Present</th>
+      <th>Absent</th>
+      <th>Total</th>
+      <th>Absent Names</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody id="tableBody"></tbody>
+</table>
+
+<div class="actions">
+  <button id="saveBtn">Save</button>
+  <button id="exportBtn">Export PDF</button>
+  <button id="deleteBtn">Delete Account</button>
+</div>
+
+</body>
+</html>
+
+
